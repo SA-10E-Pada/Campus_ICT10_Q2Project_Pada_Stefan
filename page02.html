@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Club Club</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="https://pyscript.net/releases/2025.3.1/core.css" />
+        <script type="module" src="https://pyscript.net/releases/2025.3.1/core.js"></script>
+
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        
+        
+        <!--Navbar-->
+        <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+
+            <div class="container-fluid ">
+                <a class="navbar-brand" href="#" style="color:white; font-size:x-large; display: flex; justify-content: center; align-items: center; font-family: scifithick;">
+                <img src="images/freedom.webp" alt="Logo" width="40" height="34" class="d-inline-block align-text-top pr-2" >
+                    <b>INTERSOLAR MARTIANS™</b>
+                </a>
+                <div class="col dropdown ">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color:lightblue;">
+                        <i>Navigate</i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item " href="index.html">Home</a></li>
+                        <li><a class="dropdown-item"  href="page01.html">Mountain Finder</a></li>
+                        <li><a class="dropdown-item disabled" href="page02.html">bonezone</a></li>
+                        <li><a class="dropdown-item" href="page03.html">About Glerpterf</a></li>
+                    </ul>
+                </div>
+            </div>
+
+
+        </nav>
+    
+    <!--Body-->
+    <div class="content scroller" id="module">
+    <div class="container py-5">
+        <div class="row">
+            <div class="col-sm-12">
+                <!-- Card 1 -->
+                <div class="card app-card mb-4">
+                    <div class="card-header text-left">
+                        <h1 class="mb-0"><b>THE MARTIANS HAVE BEEN PWN3D</b></h1>
+                        <small class="opacity-75">Posted by: HUM4N1T33</small>
+                    </div>
+                    <div class="card-body m-1 p-4 ">
+                        <div class="mb-2">
+                            <div class="card-image content-center m-2"><img id="OutputImage" src="images/freedom.gif" class="img-fluid text-center" alt="Responsive image" style="width: 72%;"></div>
+                            <p><i>TH3 4NT1 HUM4N M4RT14NS B04RD "BONEZONE" H4S B33N PWN3D BY US!!!!!!! CL1CK THE BUTT0N T0 BL0W UP 4 R4ND0M M4RT14N C0L0NY!!!!!!!11!1!</i></p>
+                            <button py-click="play">BL0W UP A C0L0NY!!!1!!1!</button>
+                            <audio id="player" >
+                                <source src="boomboom.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                        
+                        <h1 hidden id="GoodAlert">hi</h1>
+
+                        <audio autoplay playsinline loop >
+                            <source src="ssb.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+    <!--Footer-->
+    <footer class="mt-auto">
+        <div class="container">
+            <div class="row">
+            <div class="col-md-4 my-3">
+                <h1>About Us</h1>
+                <p><sub>I'm an employee of INTERSOLAR MARTIANS™ INC, the generally acclaimed corporation! I'm hosting my own website for my fellow Martians, just in case. It's connected to the mainframe on Phobos, so you have access to the main services!</sub></p>
+            </div>
+            <div class="col-md-4 my-3">
+                <h1>Quick Links</h1>
+                <ul class="list-unstyled">
+                <li><a href="index.html" class="text-decoration-none text-white"><p><i>Home</i></p></a></li>
+                <li><a href="page03.html" class="text-decoration-none text-white"><p><i>About Me</i></p></a></li>
+                </ul>
+            </div>
+            </div>
+            <div class="row">
+            <div class="col-md-12 text-center">
+                <p>&copy; 2107 IM Inc©, no rights reserved.</p>
+            </div>
+            </div>
+        </div>
+        </div>
+        </footer>
+
+    <!--Scripts-->
+   <div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <py-script src="script.py" >
+    </py-script></div>
+    </body>
+</html>

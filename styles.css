@@ -1,0 +1,117 @@
+@font-face {
+  font-family: scifi; /* set name */
+  src: url(fonts/HandelGoLight.otf); /* url of the font */
+}
+
+@font-face {
+  font-family: impact; /* set name */
+  src: url(fonts/impact.ttf); /* url of the font */
+}
+
+@font-face {
+  font-family: scifithick; /* set name */
+  src: url(fonts/HandelGo.ttf); /* url of the font */
+}
+
+.module {
+    --x: 0px;
+    --y: 0px;
+    background-image: url(Backing.png);
+    background-position: var(--x) var(--y);
+}
+
+nav{
+    position: relative;
+    background: #000000;
+    background-image: linear-gradient(to bottom,rgba(0, 0, 0, 1) 1%, rgb(9, 44, 121) 55%, rgba(0, 0, 0, 0) 100%);
+}
+
+.card{
+    outline-style: outset;
+    outline-color: darkblue;
+
+    background: #000000;
+    background: radial-gradient(circle,rgba(63, 94, 251, 0) 16%, rgba(9, 22, 94, 0.37) 65%, rgba(54, 13, 219, 1) 100%);
+
+    color: rgb(186, 213, 232);
+    
+}
+
+.card-header{
+    outline-style: inset;
+    outline-color: darkblue;
+}
+
+button {
+    background: #2A0E9C;
+    background: radial-gradient(circle,rgba(42, 14, 156, 1) 16%, rgba(9, 22, 94, 0.4) 100%);
+    outline: blue;
+    outline-style: solid;
+}
+
+.navbutton {
+    background: blue;
+    background: radial-gradient(circle,rgb(14, 28, 156) 16%, rgba(9, 22, 94, 0.4) 100%);
+    outline: #2A0E9C;
+    outline-style: solid;
+    color:lightblue;
+}
+
+.dropdown-menu {
+    outline-style: outset;
+    background: radial-gradient(circle,rgb(14, 28, 156) 16%, rgba(9, 22, 94, 1) 100%);
+    color: rgb(186, 213, 232);
+
+    a {
+        color: white;
+    }
+}
+
+h1 {
+    color: lightblue;
+    font-family: scifithick;
+}
+
+p{
+    color: rgb(151, 190, 203);
+}
+body{
+    background-color: black;
+    font-family: scifi;
+}
+
+.scroller{
+    font-family: impact;
+    background: url("images/freedom.webp") repeat;
+    -webkit-animation: scrolling 20s linear infinite;
+    -moz-animation: scrolling 20s linear infinite;
+    -o-animation: scrolling 20s linear infinite;
+    animation: scrolling 20s linear infinite;
+    .card{
+        outline-style: outset;
+        outline-color: rgb(255, 255, 255);
+
+        background: #000000;
+        background: radial-gradient(circle,rgba(251, 63, 63, 1) 16%, rgba(158, 22, 22, 1) 65%, rgb(255, 0, 0) 100%);
+
+        color: rgb(186, 213, 232);
+        font-family: impact;
+    }
+
+    h1 {font-family: impact;}    
+
+    .card-header{
+        outline-style: inset;
+        outline-color: darkblue;
+        font-family: impact;
+    }
+}
+
+@-webkit-keyframes scrolling {
+  from{
+      background-position: 0 0;
+  }
+  to{
+      background-position: 0 105%;
+  }
+}
